@@ -1,7 +1,7 @@
 # DATASET
 We have released a synthetically generated earthquake dataset to support researchers in developing and training earthquake early warning (EEW) models for India and other regions with similar geological characteristics. This repo hopes to provide extra dataset and framework to fill gaps in the data scare region of the world for EEW systems.
 
-# StaFF-diffusion
+# HimaOFlow diffusion
 StaFF-diffusion with stacked ensemble model and flow matching for Indian dataset
 
 
